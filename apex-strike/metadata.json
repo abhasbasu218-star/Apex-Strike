@@ -1,0 +1,6 @@
+{
+  "name": "Apex Strike",
+  "description": "4-player 3D tactical FPS multiplayer game built with Three.js and Supabase Realtime.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
